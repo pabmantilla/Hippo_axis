@@ -1,0 +1,3 @@
+[submodule "Hippo_dependency_mpra"]
+	path = Hippo_dependency_mpra
+	url = git@github.com:pabmantilla/Hippo_dependency_mpra.git
